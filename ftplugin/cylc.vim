@@ -15,3 +15,6 @@ setlocal cinkeys-=0#
 setlocal formatoptions-=t
 " Do format comments
 setlocal formatoptions+=croql
+
+setlocal omnifunc=cylc#complete
+let b:undo_ftplugin = 'setlocal omnifunc<'
