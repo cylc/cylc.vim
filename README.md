@@ -7,6 +7,7 @@
 [Forum](https://cylc.discourse.group/) |
 [![Chat](https://img.shields.io/matrix/cylc-general:matrix.org)](https://matrix.to/#/#cylc-general:matrix.org)
 
+![demo](cylc.vim.gif)
 
 ## Installation
 
