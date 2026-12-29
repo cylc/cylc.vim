@@ -1,16 +1,17 @@
 # cylc.vim
 
-**Vim plugin providing support for the Cylc language.**
+**[N]Vim plugin providing support for the Cylc language.**
 
 [Cylc Website](https://cylc.org/) |
 [Contributing](CONTRIBUTING.md) |
 [Forum](https://cylc.discourse.group/) |
 [![Chat](https://img.shields.io/matrix/cylc-general:matrix.org)](https://matrix.to/#/#cylc-general:matrix.org)
 
+![demo](cylc.vim.gif)
 
-### Installation
+## Installation
 
-It is recommended to install as a Vim package
+It is recommended to install as a package
 (see [`:help packages`](https://vimhelp.org/repeat.txt.html#packages)):
 
 ```bash
@@ -21,9 +22,9 @@ git clone https://github.com/cylc/cylc.vim.git
 
 Otherwise, use your favourite plugin manager.
 
-#### Examples
+### Examples
 
-Vim Plug:
+#### Vim Plug:
 
 ```vim
 " .vimrc
@@ -32,7 +33,7 @@ Plug 'vsherratt/cylc.vim'
 call plug#end()
 ```
 
-LazyVim:
+#### LazyVim:
 
 ```lua
 -- lua/plugins/cylc.lua
@@ -40,6 +41,18 @@ return {
   -- add cylc.vim extension
   {
     "cylc/cylc.vim",
+  }
+
+  -- configure the completion source for blink
+  {
+    "saghen/blink.cmp",
+    opts = {
+      sources = {
+        per_filetype = {
+          cylc = { inherit_defaults = true, "omni" },
+        },
+      },
+    },
   }
 }
 ```
@@ -56,6 +69,9 @@ open, then add the following line to your vimrc:
 ```vim
 set foldlevelstart=99
 ```
+
+Code completions are implemented via `omnifunc`, you may need to configure the
+completion source for modern plugins like Blink, see the LazyVim example above.
 
 
 ### Developing

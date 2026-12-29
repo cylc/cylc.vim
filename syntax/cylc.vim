@@ -76,7 +76,7 @@ hi def link jinja2Comment Comment
 hi def link empy PreProc
 hi def link empyComment CursorColumn
 hi def link empyVariable PreProc
-hi def link cylcEquals LineNr
+hi def link cylcEquals Operator
 hi def link output Identifier
 hi def link suicide Special
 hi def link offset Special
